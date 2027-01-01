@@ -1,5 +1,3 @@
-<img width="1080" height="1350" alt="2027" src="https://github.com/user-attachments/assets/874cac3c-006d-4692-9328-838e0115a452" />
-
 # Is 2027 special?
 A New Year mini project exploring interesting number-theoretic properties of 2027 using Python.
 
@@ -45,3 +43,5 @@ python is_2027_special.py
 <img width="1080" height="1350" alt="2027" src="https://github.com/user-attachments/assets/342610ca-4d4c-41ae-bc1f-ffec03f92a7d" />
 
 The script verifies the mathematical properties and generates a visualization saved as `2027.png`.
+```
+<img width="1080" height="1350" alt="2027" src="https://github.com/user-attachments/assets/874cac3c-006d-4692-9328-838e0115a452" />
