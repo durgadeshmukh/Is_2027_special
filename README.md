@@ -1,3 +1,5 @@
+<img width="1080" height="1350" alt="2027" src="https://github.com/user-attachments/assets/874cac3c-006d-4692-9328-838e0115a452" />
+
 # Is 2027 special?
 A New Year mini project exploring interesting number-theoretic properties of 2027 using Python.
 
